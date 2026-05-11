@@ -225,7 +225,7 @@ The APIs were tested using Postman for:
 
 ## 🔍 Filter Posts by Founder
 
-![Filter Posts](./screenshots/filter-posts.png)
+![Filter Posts](./screenshots/filter-post.png)
 
 # 👩‍💻 Author
 
