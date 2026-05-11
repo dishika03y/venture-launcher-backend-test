@@ -207,7 +207,7 @@ The APIs were tested using Postman for:
 
 ## 📥 Get Founders
 
-![Get Founders](./screenshots/get-founders.png)
+![Get Founders](./screenshots/get-founder.png)
 
 ---
 
